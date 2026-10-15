@@ -11,6 +11,9 @@ def build_lps(pattern):
             i += 1
 
         elif length != 0:
+
+
+            
             length = lps[length - 1]
 
         else:
